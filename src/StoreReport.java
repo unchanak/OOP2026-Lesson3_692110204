@@ -9,7 +9,7 @@ public class StoreReport {
         this.storeName = storeName;
     }
 
-    static void printHeader() {
+     void printHeader() {
         System.out.println("=== " + storeName + " ===");
         reportsPrinted++;
     }

@@ -1,6 +1,7 @@
 // Task 6
 public class Main {
     public static void main(String[] args) {
+
         // TODO Task 6:
         //  1. Create 3 products:
         //       new Product("P001", "Notebook", 59.5, 20, "Stationery")
