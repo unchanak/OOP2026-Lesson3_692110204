@@ -54,7 +54,9 @@ public class Product {
         Product cheaper;
         if (a.price <= b.price) {
             cheaper = a;
+        } else {
+            cheaper = b;
         }
-        else
+        return a;
     }
 }
