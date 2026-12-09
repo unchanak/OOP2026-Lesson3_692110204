@@ -11,20 +11,20 @@ public class StoreReport {
 
      void printHeader() {
         System.out.println("=== " + storeName + " ===");
-        reportsPrinted++;
+        StoreReport.reportsPrinted++;
     }
 
-    void printFooter() {
+   static void printFooter() {
         System.out.println("Reports printed: " + reportsPrinted);
     }
 
     static int getReportsPrinted() {     // must stay static
-        return this.reportsPrinted;
+        return reportsPrinted;
     }
 
     public static void main(String[] args) {
         StoreReport r = new StoreReport("Campus Store");
-        printHeader();
-        printFooter();
+        r.printHeader();
+        r.printFooter();
     }
 }

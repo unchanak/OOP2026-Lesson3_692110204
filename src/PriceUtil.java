@@ -8,7 +8,8 @@ public class PriceUtil {
         //nobody can write new PriceUtil()
     //  2.
       static double withVat(double price) {
-          return price * (1 + Product.VAT);
+
+            return price * (1 + Product.VAT);
       }
     //  3.
         static double applyDiscount(double price, int percent) {
@@ -23,8 +24,8 @@ public class PriceUtil {
     //                                                  percent < 0 or > 100 -> return price
     //  4.
     static String toBaht(double amount) {
-        String.format("%.2f THB", amount);
-        return
+        return String.format("%.2f THB", amount);
+
     }
 
 }
