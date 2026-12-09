@@ -18,7 +18,13 @@ public class Main {
         //       Bag low stock: true
         //       Bag 20% off: 200.00 THB
         //       Cheaper: Pen
-        System.out.print("Product creat :" + Product.getTotalProducts());
+        System.out.println("Product creat :" + Product.getTotalProduct());
+        System.out.println("P003 id :" +bag.id);
+        System.out.println("Pen with Vat :" +PriceUtil.toBaht(PriceUtil.withVat(pen.price)));
+        System.out.println("Bag low stock :" + bag.isLowStock());
+        System.out.println("Bag 20% off :" + PriceUtil.toBaht(PriceUtil.applyDiscount(bag.price,20)));
+        Product cheaper = Product.cheaper(notebook,pen);
+        System.out.println("Cheaper :" + cheaper.name);
 
     }
 }
